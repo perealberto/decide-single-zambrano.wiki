@@ -2,11 +2,11 @@
 ## Indicadores del proyecto
 | Miembro del equipo 	      | Horas | Commits | LoC | Tests | Issues | Incrementos                                                                   |
 |--------------------------|-------|---------|-----|-------|--------|-------------------------------------------------------------------------------|
-| Aroca Páez, Mario        |       |         |     |       |        | - Registro de usuarios y  autenticación con Google                            |
-| Caballero Muñoz, Enrique |       |         |     |       |        | - Agregación de nuevo  tipo de votación                                       |
-| Gilabert Prieto, Claudia |       |         |     |       |        | - Implementación de  interfaz de usuario - Exportación de censos              |
-| Perea León, Alberto      |       |         |     |       |        | - Implementación de  votaciones de ranking - Tests de integración             |
-| Roldán Merat, Laura      |       |         |     |       |        | - Exportación de censos según votación  - Pintado de gráficas para resultados |
+| Aroca Páez, Mario        |       |         |     |       |        | Registro de usuarios y  autenticación con Google                            |
+| Caballero Muñoz, Enrique |       |         |     |       |        | Agregación de nuevo  tipo de votación                                       |
+| Gilabert Prieto, Claudia |       |         |     |       |        | Implementación de  interfaz de usuario y exportación de censos              |
+| Perea León, Alberto      |       |         |     |       |        | Implementación de  votaciones de ranking y tests de integración             |
+| Roldán Merat, Laura      |       |         |     |       |        | Exportación de censos según votación y pintado de gráficas para resultados |
 | TOTAL                    |       |         |     |       |        |                                                                               |
 * **Horas**: número de horas empleadas en el proyecto.
 * **Commits**: conteo de los commits hechos, sin tener en cuenta los commits previos.
