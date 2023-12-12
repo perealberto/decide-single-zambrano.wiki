@@ -1,21 +1,18 @@
-Nombre del proyecto, por ejemplo: decide-full-guadalquivir-1
-(usar el nombra del proyecto siguiendo el patrón indicado)
+# Nombre del proyecto: decide-single-zambrano
+* **Grupo**: 2
+* **Curso escolar**: 2023/2024
+* **Asignatura**: Evolución y Gestión de la Configuración
 
-grupo X (1, 2 o 3 según corresponda)
-Curso escolar: 2021/2022
-Asignatura: Evolución y gestión de la configuración
-Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
-Miembro	Implicación
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub)	[1-10]
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub)	[1-10]
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub)	[1-10]
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub)	[1-10]
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub)	[1-10]
-Enlaces de interés:
-[repositorio de código](https://github.com/loquesea)
-[sistema desplegado](https://loquesea.com.es/)
-[cualquier otro enlace de interés](https://loqueseadeinteres.org/)
-[cualquier otro enlace de interés](https://loqueseadeinteres.org/)
-[cualquier otro enlace de interés](https://loqueseadeinteres.org/)
-Footer
-© 2023 GitHub, Inc.
+## Miembros del equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
+| Miembro 	                 | Contacto             | Implicación |
+|--------------------------|----------------------|-------------|
+| Aroca Páez, Mario        | mararopae@alum.us.es | 10          |
+| Caballero Muñoz, Enrique | enrcabmun@alum.us.es | 10          |
+| Gilabert Prieto, Claudia | clagilpri@alum.us.es | 10          |
+| Perea León, Alberto      | albperleo@alum.us.es | 10          |
+| Roldán Merat, Laura      | laurolmer@alum.us.es | 10          |
+
+## Enlaces de interés:
+* **Repositorio del proyecto**: https://github.com/3ralon/decide-single-zambrano
+* **Sistema desplegado**: 
+
