@@ -56,9 +56,8 @@ Los incrementos que se le han realizado al proyecto son:
 3. Implementado un nuevo tipo de votación por ranking.
 4. Exportación del censo de todas las votaciones y de votaciones específicas en formato csv.
 5. Pintado de gráficas para la obtención de los resultados de una votación.
+6. Creación de una página de inicio bien cohesionada con las distintas partes del proyecto.
  
-
-
 ## Visión global del proceso de desarrollo
 Para poder explicar el proceso que se sigue para desarrollar un cambio dentro del proyecto, pondremos como ejemplo la adición de pruebas unitarias de las votaciones de sí/no. 
 
