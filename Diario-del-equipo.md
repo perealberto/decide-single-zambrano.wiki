@@ -72,3 +72,5 @@ Roldán Merat, Laura
 * Asistentes: Mario Aroca Páez, Claudia Gilabert Prieto, Alberto Perea León, Laura Roldán Merat
 * Acuerdos tomados:
 > Acuerdo 2023-05-01: Tras la segunda sesión de seguimiento del proyecto, el equipo decidió integrar Linter al proyecto como recomendación del profesorado y de otros compañeros de la asignatura, con el fin de ayudarnos a limpiar el código de manera más automática.
+
+> Acuerdo 2023-05-02: Se ha puesto una fecha límite para la implementación de funcionalidades nuevas, esa fecha es para el 13/12/2023. A partir de la misma, no se podrán añadir ni nuevas funcionalidades al código ni tests, solo arreglar los fallos que tenga el mismo código.
