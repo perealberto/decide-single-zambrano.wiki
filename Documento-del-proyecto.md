@@ -2,10 +2,10 @@
 ## Indicadores del proyecto
 | Miembro del equipo 	      | Horas | Commits | LoC | Tests | Issues | Incrementos                                                                   |
 |--------------------------|-------|---------|-----|-------|--------|-------------------------------------------------------------------------------|
-| Aroca Páez, Mario        |       |         |     |       |        | Registro de usuarios y  autenticación con Google                            |
-| Caballero Muñoz, Enrique |       |         |     |       |        | Agregación de nuevo  tipo de votación                                       |
-| Gilabert Prieto, Claudia |       |         |     |       |        | Implementación de  interfaz de usuario y exportación de censos              |
-| Perea León, Alberto      |       |         |     |       |        | Implementación de  votaciones de ranking y tests de integración             |
+| Aroca Páez, Mario        |       |         |     |       |        | Registro de usuarios y autenticación con Google                            |
+| Caballero Muñoz, Enrique |       |         |     |       |        | Agregación de nuevo tipo de votación (votación sí/no)                      |
+| Gilabert Prieto, Claudia |       |         |     |       |        | Implementación de interfaz de usuario y exportación de censos              |
+| Perea León, Alberto      |       |         |     |       |        | Implementación de votaciones de ranking y tests de integración             |
 | Roldán Merat, Laura      |       |         |     |       |        | Exportación de censos según votación y pintado de gráficas para resultados |
 | TOTAL                    |       |         |     |       |        |                                                                               |
 * **Horas**: número de horas empleadas en el proyecto.
@@ -33,6 +33,30 @@ Finalmente, hemos implementado un sistema de login y registro mediante Google pa
 Estos avances, tanto en la ampliación de funcionalidades como en la optimización de las mismas, se alinean con nuestro compromiso de proporcionar una plataforma robusta y amigable para nuestros usuarios, ofreciendo una experiencia más completa y satisfactoria.
 
 ## Descripción del sistema
+Para explicar el sistema desarrollado desde el punto de vista funcional, se realizará un estudio de cada módulo que haya sido modificado en el proyecto, mencionando cómo se cohesiona e integra con otros módulos. Si un módulo no ha sido manipulado por el equipo, se indicará expresamente. Al final del apartado, se reserva una sección para enumerar los cambios realizados
+
+1. Authentication.
+Se ha añadido la posibilidad de que los usuarios registrados inicien sesión. Para su implementación, se ha creado un formulario, en forms.py, para que el usuario agregue sus datos y realizar el inicio de sesión con su cuenta previamente registrada, que, luego, es utilizado en views.py para controlar ciertos aspectos de la lógica del código como que el usuario que quiere iniciar sesión existan sus datos en la base de datos previamente. Cabe destacar, que se le permite al usuario iniciar sesión con Google haciendo uso de la plataforma Google Cloud dentro de la aplicación. También, tiene un checkbox de "remember me" para evitar que el mismo tenga que introducir sus credenciales cada vez que accede al servicio web. Esta funcionalidad está integrada con todos los módulos principales ya que se puede acceder a ella en todo momento en la página ya que se sitúa en el home.
+
+2. Booth.
+
+3.  Census.
+De este módulo, se ha modificado principalmente las vistas para hacer que los usuarios que sean superuser o staff tengan acceso tanto a una exportación del censo completo, como a una exportación del censo de alguna votación en específico, ambas en formato csv. Para llevarlo a cabo, se ha creado un método get y post dentro de views.py por el que se accede a una vista vista creada, "export_csv.html", que posee 2 botones, uno de ellos para obtener el censo completo y un input que, indicándole la id de la votación que se quiere agregar, devuelve un csv del censo para esa votación. Para que la funcionalidad esté unida al resto del frontend que se ha realizado, desde la página base se añade un botón para que se pueda acceder a la misma.
+
+4. Store.
+
+5. Visualizer.
+Para este módulo, se ha modificado principalmente la vista "visualizer.html" con la finalidad de poder mostrar 2 tipos de gráficas para mostrar de una forma más dinámica y bonita los resultados de las votaciones realizadas, siempre y cuando estas no sean de tipo ranking. Se ha aprovechado, por tanto, la integración con el módulo Voting para la obtención de los resultados de las votaciones tras su post procesado.
+
+6. Voting.
+
+Los incrementos que se le han realizado al proyecto son:
+1. Registro de nuevos usuarios e inicio de sesión por Google.
+2. Agregación del tipo de votación de preguntas sí/no.
+3. Implementado un nuevo tipo de votación por ranking.
+4. Exportación del censo de todas las votaciones y de votaciones específicas en formato csv.
+5. Pintado de gráficas para la obtención de los resultados de una votación.
+ 
 
 
 ## Visión global del proceso de desarrollo
@@ -49,7 +73,14 @@ Tras finalizar el cambio, la issue y la rama se cierran y se revisa el apartado 
 Cuando se acumulan suficientes incrementos en la rama develop, se hace un volcado a la rama master, que derivará en la generación de una release  siguiendo el versionado semántico.
 
 ## Entorno de desarrollo 
-
+Para llevar a cabo el proyecto, por consenso y comodidad, el equipo determinó que se iba a utilizar _Visual Studio Code_ como entorno de desarrollo. La versión que se está utilizando es la 1.85.0. Esto se decidió debido a que el equipo ha trabajado anteriormente con esta IDE, aprovechando también que tiene una versión gratuita bastante eficiente. Para poder tener el sistema funcionando en un dispositivo en **remoto** se deben seguir los siguientes pasos:
+1. 
+2.
+3.
+4.
+5.
+6.
+7.
 
 ## Ejercicio de propuesta de cambio
 Para explicar con detenimiento cómo se realiza todo el proceso de evolución y gestión de la configuración, se propone como cambio ejemplo la funcionalidad de poder exportar el censo en formato csv. 
@@ -118,4 +149,4 @@ Si por el contrario hay 2 vistos buenos como mínimo, se podrá hacer merge de l
 **Nota**: En caso de que se realice una issue y la persona que tiene esa issue asociada no es capaz de solucionar el problema y los compañeros tampoco, esa issue se cierra automáticamente y se marca como "Not planned" dentro del tablero del proyecto.
 
 ## Conclusiones y trabajo futuro
-
+-- TODO --
