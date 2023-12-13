@@ -5,9 +5,13 @@
 
 ## Miembros del grupo (en orden alfabético según apellido):
 Aroca Páez, Mario
+
 Caballero Muñoz, Enrique
+
 Gilabert Prieto, Claudia
+
 Perea León, Alberto
+
 Roldán Merat, Laura
 
 # Resumen de total de reuniones empleadas en el equipo
@@ -29,6 +33,13 @@ Roldán Merat, Laura
 
 > Acuerdo 2023-01-04: Elección de incrementos a realizar para el proyecto. Se tomaron 13 incrementos en total de la lista de funcionalidad que ofreció el profesorado de la asignatura.
 
+> Acuerdo 2023-01-05: Determinación del formato de los issues, commits y ramas, siguiendo la metodología GitFlow. El idioma para programar es en inglés para la lógica del código y en español para el frontend.
+
+> Acuerdo 2023-01-06: Acuerdo de que para aceptar una pull request deben de haber mínimo 1 revisión de aprobación y no deben haber peticiones de cambio.
+
+> Acuerdo 2023-01-07: Se decidió programar de forma individual y si algún integrante se atasca, se le ayudaría. En caso de que algunos integrantes lo prefiriesen, se habilita la opción de programar en pares.
+
+> Acuerdo 2023-01-08: Despliegue por Docker ya que algunos integrantes tienen máquinas virtuales y no pueden hacer un despliegue por Vagrant.
 
 ## ACTA 2023-02
 * Asistentes: Todos los miembros del equipo.
@@ -38,18 +49,26 @@ Roldán Merat, Laura
 ## ACTA 2023-03
 * Asistentes: Todos los miembros del equipo.
 * Acuerdos tomados:
-> Acuerdo 2023-03-01: Cambio de funcionalidades a realizar. Tras el M2, se nos recomendó reducir la cantidad de funcionalidades que se iban a implementar, por tanto, el equipo redujo el número de incrementos funcionales de la lista de funcionalidades.
+> Acuerdo 2023-03-01: Cambio de funcionalidades a realizar. Tras el M2, se nos recomendó reducir la cantidad de funcionalidades que se iban a implementar, y, tiempo después, el equipo redujo el número de incrementos funcionales de la lista de funcionalidades. Acabó quedándose en 5 funcionalidades principales.
 
-> Acuerdo 2023-03-02: 
+> Acuerdo 2023-03-02: Declaración del tablero del proyecto y etiquetas para gestionar las issues e incidencias. 
 
+> Acuerdo 2023-03-03: Uso de Clockify para medir el tiempo de forma precisa para cada realización de una tarea.
 
 ## ACTA 2023-04
 * Asistentes: Todos los miembros del equipo.
 * Acuerdos tomados:
-> Acuerdo 2023-03-01: Cambio de funcionalidades a realizar. Tras el M2, se nos recomendó reducir la cantidad de funcionalidades que se iban a implementar, por tanto, el equipo redujo el número de incrementos funcionales de la lista de funcionalidades.
+> Acuerdo 2023-04-01: Tras la primera sesión de seguimiento del proyecto, se decidió integrar Codacy en el proyecto para que lanzara recomendaciones del código y nos ayudara a tener un proyecto más limpio.
 
-> Acuerdo 2023-03-02: 
+> Acuerdo 2023-04-02: Desplegar la aplicación aparte de con Docker, con Render para tener un resguardo para el M3.
 
-> Acuerdo 2023-03-03: 
+> Acuerdo 2023-04-03: Acuerdo del uso del tablero de Discussions de GitHub para ir anunciando novedades que afecten al proyecto.
 
-> Acuerdo 2023-03-04: 
+> Acuerdo 2023-04-04: Cuando se termine una tarea, la rama asociada a la misma se debe cerrar para que el repositorio quede más limpio.
+
+> Acuerdo 2023-04-05: Creación de una columna de descarte dentro del proyecto, para aquellas tareas que no se vayan a realizar al final.
+
+## ACTA 2023-05
+* Asistentes: Mario Aroca Páez, Claudia Gilabert Prieto, Alberto Perea León, Laura Roldán Merat
+* Acuerdos tomados:
+> Acuerdo 2023-05-01: Tras la segunda sesión de seguimiento del proyecto, el equipo decidió integrar Linter al proyecto como recomendación del profesorado y de otros compañeros de la asignatura, con el fin de ayudarnos a limpiar el código de manera más automática.
