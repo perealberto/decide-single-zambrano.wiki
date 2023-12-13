@@ -36,19 +36,86 @@ Estos avances, tanto en la ampliación de funcionalidades como en la optimizaci�
 
 
 ## Visión global del proceso de desarrollo
-Para poder explicar el proceso que se sigue para desarrollar un cambio dentro del proyecto, pondremos como ejemplo la funcionalidad de poder exportar el censo en formato csv. En primer lugar, el integrante pensará en el cambio que quiere realizar. A pesar de no ser obligatorio, dada nuestra política de equipo, se recomienda que se abra una discusión o se comunique por algún medio o vía de comunicación, ya sea vía telemática o presencial, en especial si involucra modificar la parte de otro compañero o el cambio incluye alguna novedad de la que los miembros deberían estar informados. 
+Para poder explicar el proceso que se sigue para desarrollar un cambio dentro del proyecto, pondremos como ejemplo la adición de pruebas unitarias de las votaciones de sí/no. 
 
-Una vez se ha comunicado, o no, se procedería a crear una tarea en el panel de proyectos del proyecto dentro de GitHub, siguiendo el esquema que tiene el equipo para crearlas y asignándole las respectivas etiquetas dependiendo de si se va a hacer un test, añadir una funcionalidad u otra cosa y las etiquetas que indican la prioridad y el tamaño de la tarea. La estructura a seguir para crear una tarea sería: "feat/test/docs/fix o hotfix/refactor: Título de la issue". **Feat** se aplica en caso de que se quiera incrementar la funcionalidad, **test** en caso de que se quieran realizar pruebas de algo, **docs** si solamente se quiere agregar documentación, **refactor** si se quiere corregir y mejorar la presentación de un código y **fix** o **hotfix** si se quiere arreglar algo que no funciona como debería. Para la urgencia existen las etiquetas que indican la prioridad de mayor a menor: **Urgent**, **High**, **Medium**, **Low**. Para el tamaño de la funcionalidad, las etiquetas siguientes indican mayor a menor tamaño, dependiendo de cómo de grande o costoso es lo que se quiera hacer: **X-Large**, **Large**, **Medium**, **Small**, **Tiny**.
-En nuestro ejemplo, esta issue se denominaría como "feat: Exportar censo a csv", ya que se trata de agregar una funcionalidad nueva y se le agregaría una etiqueta de tamaño "Medium" ya que no es una funcionalidad muy grande y una urgencia "Medium" ya que tampoco es una tarea urgente. 
-Luego, el integrante debe poner un comentario haciendo un resumen orientativo de qué trata su tarea o por qué ha decidido abrirla. Se asigna a la persona que se vaya a encargar y se pone la etiqueta de GitHub que más se adecue a la funcionalidad a agregar. En nuestro ejemplo, la tarea se la asignaría, por ejemplo, al usuario "laurolmer", se pondría un mensaje orientativo de por qué se ha abierto la issue y se le pondría la etiqueta de "enhancement", por ejemplo.
+Para ello, en primer lugar, se debe avisar al resto del equipo de que se va a implementar el cambio mencionado previamente, ya sea por algún medio de comunicación específico, en persona o presencial, aunque lo ideal es que se mencione por el apartado Discusiones de _GitHub_. 
 
-El siguiente paso es el de crear una rama respectiva a esa tarea. Como se hace uso de GitFlow como técnica de gestión de ramas y código, la etiqueta debe tener una estructura del estilo "etiqueta/nombreRama", donde la etiqueta puede adquirir los valores **feat**, **hotfix**, **release** o **test**.
+Tras haberlo realizado, deberá crear una issue respectiva, asociándole etiquetas necesarias, miembros y un comentario explicatorio. Un ejemplo de issue sería: "test: votaciones sí/no". Tras su creación, se pasará a crear la rama siguiendo la estructura _GitFlow_, por ejemplo, desde la terminal mediante el comando _Git_ `git checkout -b test/VotacionesSiNo`. 
+
+Tras ello, utilizando la IDE _Visual Studio Code_, ya que es el entorno elegido por consenso por el grupo, el integrante al que se le ha asignado la tarea debe efectuar los cambios en él. Una vez terminados y verificado que los cambios funcionan, se actualizan los cambios del repositorio local al remoto como se especificará más abajo y se realizará una pull request desde, en este caso, test/VotacionesSiNo a develop para actualizar la rama. Esa pull request debe ser rigurosamente revisada por mínimo 2 integrantes y la integración que se tiene con _Codacy_ debe dar el visto bueno para que esta sea aceptada y se haga merge. 
+
+Tras finalizar el cambio, la issue y la rama se cierran y se revisa el apartado Actions de _GitHub_ por si apareciese algún fallo que hiciera repetir todo el proceso. 
+
+Cuando se acumulan suficientes incrementos en la rama develop, se hace un volcado a la rama master, que derivará en la generación de una release  siguiendo el versionado semántico.
 
 ## Entorno de desarrollo 
 
 
 ## Ejercicio de propuesta de cambio
+Para explicar con detenimiento cómo se realiza todo el proceso de evolución y gestión de la configuración, se propone como cambio ejemplo la funcionalidad de poder exportar el censo en formato csv. 
 
+1. En primer lugar, el integrante pensará en el cambio que quiere realizar. A pesar de no ser obligatorio, dada nuestra política de equipo, se recomienda que se abra una discusión o se comunique por algún medio o vía de comunicación, ya sea vía telemática o presencial, en especial si involucra modificar la parte de otro compañero o el cambio incluye alguna novedad de la que los miembros deberían estar informados. 
+
+2. Una vez se ha comunicado, o no, se procedería a crear una tarea en el panel de proyectos del proyecto dentro de _GitHub_, siguiendo el esquema que tiene el equipo para crearlas y asignándole las respectivas etiquetas dependiendo de si se va a hacer un test, añadir una funcionalidad u otra cosa y las etiquetas que indican la prioridad y el tamaño de la tarea. La estructura a seguir para crear una tarea sería: "feat/test/docs/fix o hotfix/refactor: Título de la issue". **Feat** se aplica en caso de que se quiera incrementar la funcionalidad, **test** en caso de que se quieran realizar pruebas de algo, **docs** si solamente se quiere agregar documentación, **refactor** si se quiere corregir y mejorar la presentación de un código y **fix** o **hotfix** si se quiere arreglar algo que no funciona como debería. Para la urgencia existen las etiquetas que indican la prioridad de mayor a menor: **Urgent**, **High**, **Medium**, **Low**. Para el tamaño de la funcionalidad, las etiquetas siguientes indican mayor a menor tamaño, dependiendo de cómo de grande o costoso es lo que se quiera hacer: **X-Large**, **Large**, **Medium**, **Small**, **Tiny**.
+En nuestro ejemplo, esta issue se denominaría como "feat: Exportar censo a csv", ya que se trata de agregar una funcionalidad nueva y se le agregaría una etiqueta de tamaño "Medium" ya que no es una funcionalidad muy grande y una urgencia "Medium" ya que tampoco es una tarea urgente. 
+Luego, el integrante debe poner un comentario haciendo un resumen orientativo de qué trata su tarea o por qué ha decidido abrirla. Se asigna a la persona que se vaya a encargar y se pone la etiqueta de GitHub que más se adecue a la funcionalidad a agregar. En nuestro ejemplo, la tarea se la asignaría, por ejemplo, al usuario "laurolmer", se pondría un mensaje orientativo de por qué se ha abierto la issue y se le pondría la etiqueta de "enhancement", por ejemplo.
+
+3. El siguiente paso es el de crear una rama respectiva a esa tarea. Como se hace uso de _GitFlow_ como técnica de gestión de ramas y código, la etiqueta debe tener una estructura del estilo "etiqueta/NombreRama", donde la etiqueta puede adquirir los valores **feat**, **hotfix**, **release** o **test**. Este paso lo puede hacer tanto desde el mismo _GitHub_, creando la rama directamente, por ejemplo a la rama de nuestro ejemplo se la llamaría "feat/CensusExportationToCSV", o, bajo una terminal que apunta al directorio del proyecto ejecutando los comandos `git checkout -b feat/CensusExportationToCSV`.
+
+4. Después de la creación de la rama, la persona encargada de hacer el cambio debe abrir su entorno de desarrollo, que sería _Visual Studio Code_, ya que es el que usa todo el equipo por consenso y asegurarse de que está situado en la rama correspondiente. Con el comando `git checkout -b feat/CensusExportationToCSV` ya debería estar situado en la rama y, si se creó la rama desde GitHub debe ejecutar los comandos `git pull` y `git checkout feat/CensusExportationToCSV`. A continuación, se dispondrá a programar la parte que se le ha asignado al usuario.
+
+5. Una vez el desarrollador se haya asegurado de que ha terminado el cambio (debe haberlo probado previamente en la misma aplicación) y que se encuentra en una versión estable y funcional, (a excepción de que no sepa cómo solucionar algo) podrá pasar a subir sus cambios. La forma de proceder es abriendo una terminar desde la IDE y ejecutando los siguientes comandos en orden:
+
+   `git add /views.py` o `git add .` -> Para añadir 1 archivo específico que esté en stage o añadir todos los archivos modificados de golpe.
+
+   `git commit` -> Para confirmar los cambios realizados en el área de ensayo utilizando la plantilla específica que posee el grupo.
+
+   `git push` -> Para subir los cambios del repositorio local del usuario al repositorio remoto en _GitHub_.
+
+   La plantilla del commit tiene la siguiente estructura:
+   ```
+   tipo: asunto #id
+
+   cuerpo
+
+   ### tipo
+   # feat (nueva funcionalidad)
+   # fix (corrección de bugs)
+   # research (incorporación de código experimental, puede ser no funcional)
+   # refactor (refactorización de código)
+   # docs (actualización de documentación)
+   # test (incorporación o modificación de tests)
+   # conf (modificación de archivos de configuración)
+
+   ### asunto
+   # Consiste en una breve descripción del problema que se ha tratado y que debe de comenzar con un verbo en participio. 
+   # Se referenciará la issue correspondiente (en caso de existir) tal que: `#<ID_issue>`
+
+   ### cuerpo (opcional)
+   # Se utilizará en caso de que el asunto no sea suficientemente descriptivo.
+   ```
+
+6. Para terminar, el encargado del cambio debe ir a _GitHub_ nuevamente y abrir una "Pull Request", "Feat/CensusExportationToCSV" por ejemplo, que apunte desde la rama creada feat/CensusExportationToCSV hacia develop. En ella, deberá poner un comentario explicando los cambios realizados, por ejemplo: "Agregada un método que extraiga el csv dados todos los datos del censo y su respectivo html para obtener esos datos". Se asignará a revisores, lo incluirá dentro del proyecto del equipo, se la asignará a sí mismo y debe asociarla a la issue creada. Una vez la genere, debe esperar, primeramente, a que la integración que se tiene con _Codacy_ para el proyecto, dé el visto bueno de que el código se encuentra en buen estado, para más tarde, esperar las revisiones de los otros compañeros. 
+Si algún miembro ha solicitado cambios, no se podrá hacer merge de la misma y se deberá resolver el fallo repitiendo todo el proceso desde el paso 3, en caso de que los cambios sean grandes, creando esta vez una rama fix. Si los cambios son pequeños, se pueden resolver dentro de la misma rama, repitiendo el proceso desde el paso 4.
+Si por el contrario hay 2 vistos buenos como mínimo, se podrá hacer merge de la pull request.
+
+7. Tras haber sido aceptada, se debe revisar el apartado _Actions_ de _GitHub_ para comprobar que todo está en orden y devuelve un check en verde. Si no lo devolviera, se debe analizar el código de nuevo y si el error es esencial, se repite todo el proceso desde el paso 1.
+
+8. Tras comprobar que todo está en orden, si no se ha cerrado automáticamente la issue junto con la pull request, se debe cerrar manualmente. El resultado es que aparezca la rama "feat: Exportar censo a csv" en la columna Done del proyecto. Por otro lado, la rama se deberá cerrar para que el repositorio quede más limpio.
+
+9. Una vez se acumulen suficientes cambios en la rama develop y el equipo se haya asegurado de que la rama se encuentra totalmente actualizada y exenta de fallos, se hará un volcado del contenido de la misma hacia la rama master del proyecto mediante una pull request. Para ello se deberá repetir desde el paso 7.
+
+10. Tras tener la rama principal master actualizada, el equipo realizará una release del proyecto, aplicando el versionado semántico. 
+   ```
+   Dado un número de versión MAYOR.MENOR.PARCHE, se incrementa:
+
+   La versión MAYOR cuando realizas un cambio incompatible en el API,
+   La versión MENOR cuando añades funcionalidad compatible con versiones anteriores, y
+   La versión PARCHE cuando reparas errores compatibles con versiones anteriores.
+   Hay disponibles etiquetas para prelanzamiento y metadata de compilación como extensiones al formato MAYOR.MENOR.PARCHE.
+   ```
+
+**Nota**: En caso de que se realice una issue y la persona que tiene esa issue asociada no es capaz de solucionar el problema y los compañeros tampoco, esa issue se cierra automáticamente y se marca como "Not planned" dentro del tablero del proyecto.
 
 ## Conclusiones y trabajo futuro
 
