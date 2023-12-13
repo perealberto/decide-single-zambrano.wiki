@@ -15,11 +15,11 @@ Perea León, Alberto
 Roldán Merat, Laura
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones (TR): 9
-* Total de reuniones presenciales (TRP): 4
+* Total de reuniones (TR): 10
+* Total de reuniones presenciales (TRP): 5
 * Total de reuniones virtuales (TRV): 5
-* Total de tiempo empleado en reuniones presenciales (TTRP): 5 horas
-* Total de tiempo empleado en reuniones virtuales (TTRP): 4 horas
+* Total de tiempo empleado en reuniones presenciales (TTRP): 9 horas.
+* Total de tiempo empleado en reuniones virtuales (TTRP): 7 horas.
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2023-01
