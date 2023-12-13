@@ -49,7 +49,7 @@ Roldán Merat, Laura
 ## ACTA 2023-03
 * Asistentes: Todos los miembros del equipo.
 * Acuerdos tomados:
-> Acuerdo 2023-03-01: Cambio de funcionalidades a realizar. Tras el M2, se nos recomendó reducir la cantidad de funcionalidades que se iban a implementar, y, tiempo después, el equipo redujo el número de incrementos funcionales de la lista de funcionalidades. Acabó quedándose en 5 funcionalidades principales.
+> Acuerdo 2023-03-01: Cambio de funcionalidades a realizar. Tras el M2, se nos recomendó reducir la cantidad de funcionalidades que se iban a implementar, y, tiempo después, el equipo redujo el número de incrementos funcionales de la lista de funcionalidades. Acabó quedándose en 6 funcionalidades principales.
 
 > Acuerdo 2023-03-02: Declaración del tablero del proyecto y etiquetas para gestionar las issues e incidencias. 
 
