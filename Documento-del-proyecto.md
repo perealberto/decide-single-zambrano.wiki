@@ -38,7 +38,7 @@ Estos avances, tanto en la ampliación de funcionalidades como en la optimizaci�
 Para explicar el sistema desarrollado desde el punto de vista funcional, se realizará un estudio de cada módulo que haya sido modificado en el proyecto, mencionando cómo se cohesiona e integra con otros módulos. Si un módulo no ha sido manipulado por el equipo, se indicará expresamente. Al final del apartado, se reserva una sección para enumerar los cambios realizados
 
 1. Authentication.
-Se ha añadido la posibilidad de que los usuarios registrados inicien sesión. Para su implementación, se ha creado un formulario, en forms.py, para que el usuario agregue sus datos y realizar el inicio de sesión con su cuenta previamente registrada, que, luego, es utilizado en views.py para controlar ciertos aspectos de la lógica del código como que el usuario que quiere iniciar sesión existan sus datos en la base de datos previamente. Cabe destacar, que se le permite al usuario iniciar sesión con Google haciendo uso de la plataforma Google Cloud dentro de la aplicación. También, tiene un checkbox de "remember me" para evitar que el mismo tenga que introducir sus credenciales cada vez que accede al servicio web. Esta funcionalidad está integrada con todos los módulos principales ya que se puede acceder a ella en todo momento en la página ya que se sitúa en el home.
+Se ha añadido la posibilidad de que los usuarios registrados inicien sesión. Para su implementación, se ha creado un formulario, en forms.py, para que el usuario agregue sus datos y realizar el inicio de sesión con su cuenta previamente registrada, que, luego, es utilizado en views.py para controlar ciertos aspectos de la lógica del código como que el usuario que quiere iniciar sesión existan sus datos en la base de datos previamente. Cabe destacar, que se le permite al usuario iniciar sesión con Google haciendo uso de la plataforma Google Cloud dentro de la aplicación. También, tiene un checkbox de "remember me" para evitar que el mismo tenga que introducir sus credenciales cada vez que accede al servicio web. De forma adicional, también se han agregado cambios para poder registrarse en la aplicación, cosa que esta antes no permitía. Estas funcionalidades están integradas con todos los módulos principales ya que se puede acceder a ella en todo momento en la página ya que se sitúa en el home.
 
 2. Booth.
 
@@ -53,12 +53,13 @@ Para este módulo, se ha modificado principalmente la vista "visualizer.html" co
 6. Voting.
 
 Los incrementos que se le han realizado al proyecto son:
-1. Registro de nuevos usuarios e inicio de sesión por Google.
-2. Agregación del tipo de votación de preguntas sí/no.
-3. Implementado un nuevo tipo de votación por ranking.
-4. Exportación del censo de todas las votaciones y de votaciones específicas en formato csv.
-5. Pintado de gráficas para la obtención de los resultados de una votación.
-6. Creación de una página de inicio bien cohesionada con las distintas partes del proyecto.
+1. Inicio de sesión normal o por Google.
+2. Registro de usuarios.
+3. Agregación del tipo de votación de preguntas sí/no.
+4. Implementado un nuevo tipo de votación por ranking.
+5. Exportación del censo de todas las votaciones y de votaciones específicas en formato csv.
+6. Pintado de gráficas para la obtención de los resultados de una votación.
+7. Creación de una página de inicio bien cohesionada con las distintas partes del proyecto.
  
 ## Visión global del proceso de desarrollo
 Para poder explicar el proceso que se sigue para desarrollar un cambio dentro del proyecto, pondremos como ejemplo la adición de pruebas unitarias de las votaciones de sí/no. 
@@ -75,12 +76,19 @@ Cuando se acumulan suficientes incrementos en la rama develop, se hace un volcad
 
 ## Entorno de desarrollo 
 Para llevar a cabo el proyecto, por consenso y comodidad, el equipo determinó que se iba a utilizar _Visual Studio Code_ como entorno de desarrollo. La versión que se está utilizando es la 1.85.0. Esto se decidió debido a que el equipo ha trabajado anteriormente con esta IDE, aprovechando también que tiene una versión gratuita bastante eficiente. Para poder tener el sistema funcionando en un dispositivo en **remoto** se deben seguir los siguientes pasos:
+
 1. 
+
 2.
+
 3.
+
 4.
+
 5.
+
 6.
+
 7.
 
 ## Ejercicio de propuesta de cambio
