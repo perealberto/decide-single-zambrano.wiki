@@ -32,7 +32,6 @@ Finalmente, hemos implementado un sistema de login y registro mediante Google pa
 
 Estos avances, tanto en la ampliación de funcionalidades como en la optimización de las mismas, se alinean con nuestro compromiso de proporcionar una plataforma robusta y amigable para nuestros usuarios, ofreciendo una experiencia más completa y satisfactoria.
 
---TODO MENCIONAR EL BOOTH--
 
 ## Descripción del sistema
 Para explicar el sistema desarrollado desde el punto de vista funcional, se realizará un estudio de cada módulo que haya sido modificado en el proyecto, mencionando cómo se cohesiona e integra con otros módulos. Si un módulo no ha sido manipulado por el equipo, se indicará expresamente. Al final del apartado, se reserva una sección para enumerar los cambios realizados
