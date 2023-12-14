@@ -8,12 +8,7 @@
 | Perea León, Alberto      |       |         |     |       |        | Implementación de votaciones de ranking y tests de integración             |
 | Roldán Merat, Laura      |       |         |     |       |        | Exportación de censos según votación y pintado de gráficas para resultados |
 | TOTAL                    |       |         |     |       |        |                                                                               |
-* **Horas**: número de horas empleadas en el proyecto.
-* **Commits**: conteo de los commits hechos, sin tener en cuenta los commits previos.
-* **LoC**: conteo de las líneas de código producidas por el equipo sin contar las que ya existían o las que se producen al incluir código de terceros.
-* **Test**: conteo de los test realizados nuevos, sin contar los que existían previamente.
-* **Issues**: Conteo de las issues gestionadas dentro del proyecto.
-* **Incremento**: Principal incremento funcional del que se ha hecho cargo el miembro del proyecto.
+
 
 ## Integración con otros equipos
 Por consenso del grupo se ha escogido que el proyecto sea de tipo Decide-Single, por tanto, no se ha realizado la integración del proyecto con el de otros equipos de la asignatura.
@@ -57,8 +52,9 @@ Los incrementos que se le han realizado al proyecto son:
 3. Agregación del tipo de votación de preguntas sí/no.
 4. Implementado un nuevo tipo de votación por ranking.
 5. Exportación del censo de todas las votaciones y de votaciones específicas en formato csv.
-6. Pintado de gráficas para la obtención de los resultados de una votación.
+6. Pintado de gráficas para la obtención de los resultados de votaciones de sí/no y normales.
 7. Creación de una página de inicio bien cohesionada con las distintas partes del proyecto.
+8. Panel de administrador propio (no el de Django).
  
 ## Visión global del proceso de desarrollo
 Para poder explicar el proceso que se sigue para desarrollar un cambio dentro del proyecto, pondremos como ejemplo la adición de pruebas unitarias de las votaciones de sí/no. 
