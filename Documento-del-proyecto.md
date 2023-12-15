@@ -35,6 +35,7 @@ Para explicar el sistema desarrollado desde el punto de vista funcional, se real
 Se ha añadido la posibilidad de que los usuarios registrados inicien sesión. Para su implementación, se ha creado un formulario, en forms.py, para que el usuario agregue sus datos y realizar el inicio de sesión con su cuenta previamente registrada, que, luego, es utilizado en views.py para controlar ciertos aspectos de la lógica del código como que el usuario que quiere iniciar sesión existan sus datos en la base de datos previamente. Cabe destacar, que se le permite al usuario iniciar sesión con Google haciendo uso de la plataforma Google Cloud dentro de la aplicación. También, tiene un checkbox de "remember me" para evitar que el mismo tenga que introducir sus credenciales cada vez que accede al servicio web. De forma adicional, también se han agregado cambios para poder registrarse en la aplicación, cosa que esta antes no permitía. Estas funcionalidades están integradas con todos los módulos principales ya que se puede acceder a ella en todo momento en la página ya que se sitúa en el home.
 
 2. Booth.
+Se intentó realizar una modificación en este módulo con el propósito de permitir que los usuarios que se registren en la aplicación a través de Google pudieran participar en la votación. Sin embargo, se optó por abandonar este ajuste debido a la considerable complejidad que implicaba, considerando los recursos limitados de una sola persona. La decisión se basó en la necesidad de priorizar otras tareas para garantizar la funcionalidad del proyecto y el cumplimiento de los requisitos establecidos.
 
 3.  Census.
 De este módulo, se ha modificado principalmente las vistas para hacer que los usuarios que sean superuser o staff tengan acceso tanto a una exportación del censo completo, como a una exportación del censo de alguna votación en específico, ambas en formato csv. Para llevarlo a cabo, se ha creado un método get y post dentro de views.py por el que se accede a una vista vista creada, "export_csv.html", que posee 2 botones, uno de ellos para obtener el censo completo y un input que, indicándole la id de la votación que se quiere agregar, devuelve un csv del censo para esa votación. Para que la funcionalidad esté unida al resto del frontend que se ha realizado, desde la página base se añade un botón para que se pueda acceder a la misma.
@@ -144,7 +145,7 @@ Si por el contrario hay 2 vistos buenos como mínimo, se podrá hacer merge de l
    ```
    Dado un número de versión MAYOR.MENOR.PARCHE, se incrementa:
 
-   La versión MAYOR cuando realizas un cambio incompatible en el API,
+   La versión MAYOR cuando realizas un cambio incompatible en la aplicación,
    La versión MENOR cuando añades funcionalidad compatible con versiones anteriores, y
    La versión PARCHE cuando reparas errores compatibles con versiones anteriores.
    Hay disponibles etiquetas para prelanzamiento y metadata de compilación como extensiones al formato MAYOR.MENOR.PARCHE.
