@@ -5,7 +5,7 @@
 | Aroca Páez, Mario        |       |         |     |       |        | Registro de usuarios y autenticación con Google                            |
 | Caballero Muñoz, Enrique |       |         |     |       |        | Agregación de nuevo tipo de votación (votación sí/no)                      |
 | Gilabert Prieto, Claudia |       |         |     |       |        | Implementación de interfaz de usuario y exportación de censos              |
-| Perea León, Alberto      |       |         |     |       |        | Implementación de votaciones de ranking y tests de integración             |
+| Perea León, Alberto      |       |         |     |       |        | Implementación de votaciones de ranking y tests de integración con casos límite             |
 | Roldán Merat, Laura      |       |         |     |       |        | Exportación de censos según votación y pintado de gráficas para resultados |
 | TOTAL                    |       |         |     |       |        |                                                                               |
 
