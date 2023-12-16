@@ -6,14 +6,14 @@
 | Caballero Muñoz, Enrique |       |         |     |  22   |8 (1 not planned)| Implementación de tipo de votación "sí/no", homepage y panel de administración para manejar votaciones, preguntas y censo  |
 | Gilabert Prieto, Claudia |       |         |     |   7   |14 (2 not planned)| Implementación de interfaz de usuario y exportación de censos    |
 | Perea León, Alberto      |       |         |     |   6   |15 (2 not planned)| Implementación de votaciones de ranking                          |
-| Roldán Merat, Laura      |       |         |     |   7   |16 (2 not planned)| Exportación de censos según votación y pintado de gráficas para resultados |
+| Roldán Merat, Laura      |       |         |     |   7   |16 (2 not planned)| Exportación de censos según votación y pintado de gráficas para resultados y documentación |
 | TOTAL                    |       |         |     |       | 52 (7 not planned)|                                                                 |
 
 Evidencias de tiempo invertido:
 
 Evidencias de líneas de código y commits:
 
-Evidencias de issues:
+Evidencias de issues: Mirar la sección de GitHub de Issues o Projects
 
 
 
