@@ -2,12 +2,19 @@
 ## Indicadores del proyecto
 | Miembro del equipo 	      | Horas | Commits | LoC | Tests | Issues | Incrementos                                                                   |
 |--------------------------|-------|---------|-----|-------|--------|-------------------------------------------------------------------------------|
-| Aroca Páez, Mario        |       |         |     |       |        | Registro de usuarios y autenticación con Google                            |
+| Aroca Páez, Mario        |       |         |     |  16   |        | Registro de usuarios y autenticación con Google                            |
 | Caballero Muñoz, Enrique |       |         |     |       |        | Agregación de nuevo tipo de votación (votación sí/no)                      |
-| Gilabert Prieto, Claudia |       |         |     |       |        | Implementación de interfaz de usuario y exportación de censos              |
-| Perea León, Alberto      |       |         |     |       |        | Implementación de votaciones de ranking y tests de integración con casos límite             |
-| Roldán Merat, Laura      |       |         |     |       |        | Exportación de censos según votación y pintado de gráficas para resultados |
+| Gilabert Prieto, Claudia |       |         |     |   7   |        | Implementación de interfaz de usuario y exportación de censos              |
+| Perea León, Alberto      |       |         |     |   6   |        | Implementación de votaciones de ranking y tests de integración con casos límite             |
+| Roldán Merat, Laura      |       |         |     |   7   |        | Exportación de censos según votación y pintado de gráficas para resultados |
 | TOTAL                    |       |         |     |       |        |                                                                               |
+
+Evidencias de tiempo invertido:
+
+Evidencias de líneas de código y commits:
+
+Evidencias de issues:
+
 
 
 ## Integración con otros equipos
@@ -40,12 +47,10 @@ Se intentó realizar una modificación en este módulo con el propósito de perm
 3.  Census.
 De este módulo, se ha modificado principalmente las vistas para hacer que los usuarios que sean superuser o staff tengan acceso tanto a una exportación del censo completo, como a una exportación del censo de alguna votación en específico, ambas en formato csv. Para llevarlo a cabo, se ha creado un método get y post dentro de views.py por el que se accede a una vista vista creada, "export_csv.html", que posee 2 botones, uno de ellos para obtener el censo completo y un input que, indicándole la id de la votación que se quiere agregar, devuelve un csv del censo para esa votación. Para que la funcionalidad esté unida al resto del frontend que se ha realizado, desde la página base se añade un botón para que se pueda acceder a la misma.
 
-4. Store.
-
-5. Visualizer.
+4. Visualizer.
 Para este módulo, se ha modificado principalmente la vista "visualizer.html" con la finalidad de poder mostrar 2 tipos de gráficas para mostrar de una forma más dinámica y bonita los resultados de las votaciones realizadas, siempre y cuando estas no sean de tipo ranking. Se ha aprovechado, por tanto, la integración con el módulo Voting para la obtención de los resultados de las votaciones tras su post procesado.
 
-6. Voting.
+5. Voting.
 Los principales cambios en este módulo son: _votación si/no_, en la que sólo tienes que plantear el enunciado porque las opciones de respuesta (si/no) se generan automáticamente; _votación en ranking_, en la que creas varias opciones que los votantes ordenarán por preferencia posteriormente; _panel de administración_ bien cohesionado con las distintas partes del proyecto. Para implementar estas funcionalidades se han modificado los modelos _Question_ (agregándole el atributo enumerado _question_type_) y _Voting_ (modificando su método _do_postproc_ de votos) del archivo _voting/model.py_. Además, para la construcción del _panel de administración_ se han modificado y agregado controladores en el archivo _voting/views.py_, cubriendo los casos de uso de los nuevos tipos de votación y de las vistas del panel que conectan los diferentes módulos. Luego, en cuanto a la integración, se ha modificado el módulo _booth_. En concreto, la funcionalidad en javascript de la plantilla _booth/templates/booth.html_ para que pueda procesar y validar votaciones de tipo ranking.
 
 Los incrementos que se le han realizado al proyecto son:
@@ -72,21 +77,109 @@ Tras finalizar el cambio, la issue y la rama se cierran y se revisa el apartado 
 Cuando se acumulan suficientes incrementos en la rama develop, se hace un volcado a la rama master, que derivará en la generación de una release  siguiendo el versionado semántico.
 
 ## Entorno de desarrollo 
-Para llevar a cabo el proyecto, por consenso y comodidad, el equipo determinó que se iba a utilizar _Visual Studio Code_ como entorno de desarrollo. La versión que se está utilizando es la 1.85.0. Esto se decidió debido a que el equipo ha trabajado anteriormente con esta IDE, aprovechando también que tiene una versión gratuita bastante eficiente. Para poder tener el sistema funcionando en un dispositivo en **remoto** se deben seguir los siguientes pasos:
+Para llevar a cabo el proyecto, por consenso y comodidad, el equipo determinó que se iba a utilizar _Visual Studio Code_ como entorno de desarrollo. La versión que se está utilizando es la 1.85.0. Esto se decidió debido a que el equipo ha trabajado anteriormente con esta IDE, aprovechando también que tiene una versión gratuita bastante eficiente. Como lenguaje de programación se utiliza _Python_, específicamente la versión 3.10.12 y _JavaScript_ para alguna operación dinámica relacionada con el frontend. Para poder programar de mejor forma, algunos integrantes han instalado plugins de _Visual Studio Code_ como, _Black Formatter_ que asegura que salten advertencias o arregle partes del código para que este se mantenga lo más sano posible, siguiendo la guía de _PEP 8_, _Django_ y _Django Template Support_ que agregan snippets de _Django_ para facilitar el relleno de estilos en general.
 
-1. 
+Para poder tener el sistema funcionando en un dispositivo en **local**, se deben seguir los siguientes pasos:
 
-2.
+1. Instalación de dependencias (en la cmd): 
+```
+sudo apt update
+sudo apt install python3.10 python3.10-dev python3.10-venv python3-pip
+sudo apt install postgresql libpq-dev
+sudo apt install git
+```
 
-3.
+2. Declaración del entorno virtual de Python (en la cmd):
+```
+python3.10 -m venv egcenv
+source egcenv/bin/activate 
+```
 
-4.
+3. Clonar el repositorio (en la cmd):
+```
+git clone https://github.com/3ralon/decide-single-zambrano/
+```
 
-5.
+4. Descargar dependencias de la aplicación (en la cmd dentro del directorio decide-single-zambrano):
+```
+pip install -r requirements.txt
+pip install pynose
+```
 
-6.
+5. Declaración de un usuario y la base de datos asociada a ese usuario:
+```
+sudo su - postgres
+psql -c "create user decideuser with password 'decideuserpass123'"
+psql -c "create database decidedb owner decideuser"
+exit
+```
 
-7.
+6. Generación del archivo local_settings.py:
+```
+cp local_settings.example.py local_settings.py
+gedit local_settings.py
+```
+
+Dentro del local_settings.py: 
+```
+ALLOWED_HOSTS = ["*"]
+
+# Modules in use, commented modules that you won't use
+MODULES = [
+    'authentication',
+    'base',
+    'booth',
+    'census',
+    'mixnet',
+    'postproc',
+    'store',
+    'visualizer',
+    'voting',
+]
+
+BASEURL = 'http://localhost:8000'
+
+APIS = {
+    'authentication': BASEURL,
+    'base': BASEURL,
+    'booth': BASEURL,
+    'census': BASEURL,
+    'mixnet': BASEURL,
+    'postproc': BASEURL,
+    'store': BASEURL,
+    'visualizer': BASEURL,
+    'voting': BASEURL,
+}
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'decidedb',
+        'USER': 'decideuser',
+        'PASSWORD': 'decideuserpass123',
+        'HOST': 'localhost',
+        'PORT': '5432',
+    }
+}
+
+# number of bits for the key, all auths should use the same number of bits
+KEYBITS = 256
+```
+
+7. Se crea un superuser para gestionar la aplicación (dentro del directorio decide-single-zambrano/decide):
+```
+./manage.py createsuperuser
+Username: admin
+Email: 
+Password: admin
+Password: admin
+```
+
+8. Se hacen las migraciones y ya se podría correr la aplicación:
+```
+./manage.py migrate
+./manage.py runserver
+```
 
 ## Ejercicio de propuesta de cambio
 Para explicar con detenimiento cómo se realiza todo el proceso de evolución y gestión de la configuración, se propone como cambio ejemplo la funcionalidad de poder exportar el censo en formato csv. 
