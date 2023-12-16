@@ -120,7 +120,7 @@ cp local_settings.example.py local_settings.py
 gedit local_settings.py
 ```
 
-Dentro del local_settings.py: 
+   Dentro del local_settings.py: 
 ```
 ALLOWED_HOSTS = ["*"]
 
