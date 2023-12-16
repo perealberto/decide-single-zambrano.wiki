@@ -2,12 +2,12 @@
 ## Indicadores del proyecto
 | Miembro del equipo 	      | Horas | Commits | LoC | Tests | Issues | Incrementos                                                                   |
 |--------------------------|-------|---------|-----|-------|--------|-------------------------------------------------------------------------------|
-| Aroca Páez, Mario        |       |         |     |  16   |        | Registro de usuarios y autenticación con Google                            |
-| Caballero Muñoz, Enrique |       |         |     |  22     |        | Implementación de tipo de votación "sí/no", homepage y panel de administración para manejar votaciones, preguntas y censo                     |
-| Gilabert Prieto, Claudia |       |         |     |   7   |        | Implementación de interfaz de usuario y exportación de censos              |
-| Perea León, Alberto      |       |         |     |   6   |        | Implementación de votaciones de ranking                                    |
-| Roldán Merat, Laura      |       |         |     |   7   |        | Exportación de censos según votación y pintado de gráficas para resultados |
-| TOTAL                    |       |         |     |       |        |                                                                            |
+| Aroca Páez, Mario        |       |         |     |  16   |14 (4 not planned)| Registro de usuarios y autenticación con Google                  |
+| Caballero Muñoz, Enrique |       |         |     |  22   |8 (1 not planned)| Implementación de tipo de votación "sí/no", homepage y panel de administración para manejar votaciones, preguntas y censo  |
+| Gilabert Prieto, Claudia |       |         |     |   7   |14 (2 not planned)| Implementación de interfaz de usuario y exportación de censos    |
+| Perea León, Alberto      |       |         |     |   6   |15 (2 not planned)| Implementación de votaciones de ranking                          |
+| Roldán Merat, Laura      |       |         |     |   7   |16 (2 not planned)| Exportación de censos según votación y pintado de gráficas para resultados |
+| TOTAL                    |       |         |     |       | 52 (7 not planned)|                                                                 |
 
 Evidencias de tiempo invertido:
 
