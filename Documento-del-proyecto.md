@@ -48,10 +48,10 @@ Se intentó realizar una modificación en este módulo con el propósito de perm
 De este módulo, se ha modificado principalmente las vistas para hacer que los usuarios que sean superuser o staff tengan acceso tanto a una exportación del censo completo, como a una exportación del censo de alguna votación en específico, ambas en formato csv. Para llevarlo a cabo, se ha creado un método get y post dentro de views.py por el que se accede a una vista vista creada, "export_csv.html", que posee 2 botones, uno de ellos para obtener el censo completo y un input que, indicándole la id de la votación que se quiere agregar, devuelve un csv del censo para esa votación. Para que la funcionalidad esté unida al resto del frontend que se ha realizado, desde la página base se añade un botón para que se pueda acceder a la misma.
 
 4. Visualizer.
-Para este módulo, se ha modificado principalmente la vista "visualizer.html" con la finalidad de poder mostrar 2 tipos de gráficas para mostrar de una forma más dinámica y bonita los resultados de las votaciones realizadas, siempre y cuando estas no sean de tipo ranking. Se ha aprovechado, por tanto, la integración con el módulo Voting para la obtención de los resultados de las votaciones tras su post procesado.
+Para este módulo, se ha modificado principalmente la vista "visualizer.html" con la finalidad de poder mostrar 2 tipos de gráficas para mostrar de una forma más dinámica y bonita los resultados de las votaciones realizadas, siempre y cuando estas no sean de tipo ranking. Se ha aprovechado, por tanto, la integración con el módulo Voting para la obtención de los resultados de las votaciones sí/no tras su post procesado. 
 
 5. Voting.
-Los principales cambios en este módulo son: _votación si/no_, en la que sólo tienes que plantear el enunciado porque las opciones de respuesta (si/no) se generan automáticamente; _votación en ranking_, en la que creas varias opciones que los votantes ordenarán por preferencia posteriormente; _panel de administración_ bien cohesionado con las distintas partes del proyecto. Para implementar estas funcionalidades se han modificado los modelos _Question_ (agregándole el atributo enumerado _question_type_) y _Voting_ (modificando su método _do_postproc_ de votos) del archivo _voting/model.py_. Además, para la construcción del _panel de administración_ se han modificado y agregado controladores en el archivo _voting/views.py_, cubriendo los casos de uso de los nuevos tipos de votación y de las vistas del panel que conectan los diferentes módulos. Luego, en cuanto a la integración, se ha modificado el módulo _booth_. En concreto, la funcionalidad en javascript de la plantilla _booth/templates/booth.html_ para que pueda procesar y validar votaciones de tipo ranking.
+Los principales cambios en este módulo son: _votación sí/no_, en la que sólo tienes que plantear el enunciado porque las opciones de respuesta (sí/no) se generan automáticamente; _votación en ranking_, en la que creas varias opciones que los votantes ordenarán por preferencia posteriormente; _panel de administración_ bien cohesionado con las distintas partes del proyecto. Para implementar estas funcionalidades se han modificado los modelos _Question_ (agregándole el atributo enumerado _question_type_) y _Voting_ (modificando su método _do_postproc_ de votos) del archivo _voting/model.py_. Además, para la construcción del _panel de administración_ se han modificado y agregado controladores en el archivo _voting/views.py_, cubriendo los casos de uso de los nuevos tipos de votación y de las vistas del panel que conectan los diferentes módulos. Luego, en cuanto a la integración, se ha modificado el módulo _booth_, también se ha integrado con Census ya que los usuarios pueden añadirse para votar en estos dos tipos nuevos de votos. En concreto, la funcionalidad en javascript de la plantilla _booth/templates/booth.html_ para que pueda procesar y validar votaciones de tipo ranking.
 
 Los incrementos que se le han realizado al proyecto son:
 1. Inicio de sesión normal o por Google.
@@ -120,7 +120,8 @@ cp local_settings.example.py local_settings.py
 gedit local_settings.py
 ```
 
-   Dentro del local_settings.py: 
+Dentro del local_settings.py: 
+
 ```
 ALLOWED_HOSTS = ["*"]
 
@@ -179,6 +180,17 @@ Password: admin
 ```
 ./manage.py migrate
 ./manage.py runserver
+```
+
+Para lanzar la aplicación con _Docker_ se debe ejecutar la siguiente línea de comando en la cmd dentro del directorio decide-single-zambrano/decide/docker:
+1. Crear y lanzar un contenedor _Docker_:
+```
+docker-compose up -d
+```
+
+2. Parar el contenedor:
+```
+docker-compose down
 ```
 
 ## Ejercicio de propuesta de cambio
