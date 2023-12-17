@@ -7,7 +7,7 @@
 | Gilabert Prieto, Claudia |       |         |     |   7   |15 (2 not planned)| Implementación de interfaz de usuario y exportación de censos    |
 | Perea León, Alberto      |       |         |     |   10   |16 (2 not planned)| Implementación de votaciones de ranking                          |
 | Roldán Merat, Laura      |       |         |     |   7   |17 (2 not planned)| Exportación de censos según votación, pintado de gráficas para resultados y documentación |
-| TOTAL                    |       |         |     |       | 55 (7 not planned)|                                                                 |
+| TOTAL                    |       |         |     |   62    | 55 (7 not planned)|                                                                 |
 
 Evidencias de tiempo invertido:
 
