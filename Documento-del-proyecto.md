@@ -4,9 +4,9 @@
 |--------------------------|-------|---------|-----|-------|--------|-------------------------------------------------------------------------------|
 | Aroca Páez, Mario        |       |  30  |1623 |  16   |16 (4 not planned)| Registro de usuarios y autenticación con Google                  |
 | Caballero Muñoz, Enrique |       |  16  | 561 |  22   |8 (1 not planned)| Implementación de tipo de votación "sí/no", homepage y panel de administración para manejar votaciones, preguntas y censo  |
-| Gilabert Prieto, Claudia |       |  42  | 334 |   7   |16 (2 not planned)| Implementación de interfaz de usuario y exportación de censos    |
+| Gilabert Prieto, Claudia |       |  42  | 334 |   7   |16 (3 not planned)| Implementación de interfaz de usuario y exportación de censos    |
 | Perea León, Alberto      |       |  38  | 918 |   10  |16 (2 not planned)| Implementación de votaciones de ranking                          |
-| Roldán Merat, Laura      |       |  52  | 338 |   7   |18 (2 not planned)| Exportación de censos según votación, pintado de gráficas para resultados y documentación |
+| Roldán Merat, Laura      |       |  52  | 338 |   7   |18 (3 not planned)| Exportación de censos según votación, pintado de gráficas para resultados y documentación |
 | TOTAL                    |       | 178  | 3774|   62    | 55 (7 not planned)|                                                                 |
 
 Evidencias de tiempo invertido:
