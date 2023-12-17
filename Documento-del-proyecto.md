@@ -1,31 +1,18 @@
 # Apartados del documento
 ## Indicadores del proyecto
 | Miembro del equipo 	   | Horas | Commits | LoC | Tests | Issues | Incrementos                                                                   |
-|--------------------------|-------|---------|-----|-------|--------|-------------------------------------------------------------------------------|
-| Aroca Páez, Mario        |       |  30  |1623 |  16   |16 (4 not planned)| Registro de usuarios y autenticación con Google                  |
-| Caballero Muñoz, Enrique |       |  16  | 561 |  22   |8 (1 not planned)| Implementación de tipo de votación "sí/no", homepage y panel de administración para manejar votaciones, preguntas y censo  |
+|--------------------------|-------|---------|-----|-------|--------|------------------------------------|
+| Aroca Páez, Mario        |       |  29  |1627 |  16   |16 (4 not planned)| Registro de usuarios y autenticación con Google   |
+| Caballero Muñoz, Enrique |       |  18  | 562 |  22   |8 (1 not planned)| Implementación de tipo de votación "sí/no", homepage y panel de administración para manejar votaciones, preguntas y censo  |
 | Gilabert Prieto, Claudia |       |  42  | 334 |   7   |16 (3 not planned)| Implementación de interfaz de usuario y exportación de censos    |
-| Perea León, Alberto      |       |  38  | 918 |   10  |16 (2 not planned)| Implementación de votaciones de ranking                          |
-| Roldán Merat, Laura      |       |  52  | 338 |   7   |18 (3 not planned)| Exportación de censos según votación, pintado de gráficas para resultados y documentación |
-| TOTAL                    |       | 178  | 3774|   62    | 55 (7 not planned)|                                                                 |
+| Perea León, Alberto      |       |  38  | 918 |   10  |16 (2 not planned)| Implementación de votaciones de ranking  |
+| Roldán Merat, Laura      |       |  43  | 289 |   7   |18 (3 not planned)| Exportación de censos según votación, pintado de gráficas para resultados y documentación |
+| TOTAL                    |       | 176  | 3730|   62  | 55 (7 not planned)|                            |
 
 Evidencias de tiempo invertido:
 
 Evidencias de líneas de código y commits:
-Total commits: 178
-Total ctimes: 1347
-Total files: 160
-Total loc: 3774
-| Author                                      |   loc |   coms |   fils |  distribution   |
-|:--------------------------------------------|------:|-------:|-------:|:----------------|
-| mararopae@alum.us.es                        |  1623 |     30 |     93 | 43.0/16.9/58.1  |
-| eralon.dev@gmail.com                        |   918 |     38 |     16 | 24.3/21.3/10.0  |
-| enrcabmun@alum.us.es                        |   561 |     16 |     13 | 14.9/ 9.0/ 8.1  |
-| xxlaurarmxx@gmail.com                       |   334 |     26 |     15 | 8.9/14.6/ 9.4   |
-| clagilpri@alum.us.es                        |   263 |     20 |     14 | 7.0/11.2/ 8.8   |
-| claugp06@gmail.com                          |    53 |      2 |      4 | 1.4/ 1.1/ 2.5   |
-| 99924348+claugp06@users.noreply.github.com  |    18 |     20 |      2 | 0.5/11.2/ 1.2   |
-| 73184962+laurolmer@users.noreply.github.com |     4 |     26 |      3 | 0.1/14.6/ 1.9   |
+![image](https://github.com/3ralon/decide-single-zambrano/assets/73184962/a8d77058-1f1e-4a6e-84eb-88bb1efbd4d5)
 
 Evidencias de issues: Mirar la sección de GitHub de _Issues_ o _Projects_
 
