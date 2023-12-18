@@ -2,7 +2,7 @@
 ## Indicadores del proyecto
 | Miembro del equipo 	   | Horas | Commits | LoC | Tests | Issues | Incrementos                                                                   |
 |--------------------------|-------|---------|-----|-------|--------|------------------------------------|
-| Aroca Páez, Mario        |       |  29  |1627 |  16   |16 (4 not planned)| Registro de usuarios y autenticación con Google   |
+| Aroca Páez, Mario        |       |  29  |1627 |  16   |16 (3 not planned)| Registro de usuarios y autenticación con Google   |
 | Caballero Muñoz, Enrique |       |  18  | 562 |  22   |8 (1 not planned)| Implementación de tipo de votación "sí/no", homepage y panel de administración para manejar votaciones, preguntas y censo  |
 | Gilabert Prieto, Claudia |       |  42  | 334 |   7   |16 (3 not planned)| Implementación de interfaz de usuario y exportación de censos    |
 | Perea León, Alberto      |29:43:39|  38  | 918 |   10  |16 (2 not planned)| Implementación de votaciones de ranking  |
