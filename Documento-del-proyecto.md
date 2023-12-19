@@ -195,6 +195,20 @@ docker-compose up -d
 docker-compose down
 ```
 
+Para ejecutar la aplicación en render simplemente hace falta acceder al siguiente enlace: https://decide-bdqo.onrender.com
+
+Para que las funcionalidades relacionadas con Google funcione en local es necesario crear un nuevo proyecto dentro de Google Clout Platform console: https://console.cloud.google.com/?hl=es
+Una vez creado dentro del proyecto se debe acceder a Apis y Servicios y Credenciales
+![imagen](https://github.com/3ralon/decide-single-zambrano/assets/73229438/6c03e350-7a5e-4161-b5b3-f7385190cce6)
+
+Ahí se elige el proyecto creado y se añade la dirección host/authentication/google/login/callback/ en el caso del puerto 8000 sería:
+![imagen](https://github.com/3ralon/decide-single-zambrano/assets/73229438/e6391906-8acf-4222-ab44-a7d502848382)
+
+Una vez configurado eso se selecciona a la derecha Secreto del cliente y Descargar JSON.
+Tras esos pasos se seguirá esta guía para preparar la base de datos y el proyecto: https://github.com/3ralon/decide-single-zambrano/discussions/103
+
+Esto solo es necesario en local ya que si se accede al proyecto de render todo esto ya estará configurado por el equipo
+
 ## Ejercicio de propuesta de cambio
 Para explicar con detenimiento cómo se realiza todo el proceso de evolución y gestión de la configuración, se propone como cambio ejemplo la funcionalidad de poder exportar el censo en formato csv. 
 
