@@ -199,9 +199,13 @@ Para ejecutar la aplicación en render simplemente hace falta acceder al siguien
 
 Para que las funcionalidades relacionadas con Google funcione en local es necesario crear un nuevo proyecto dentro de Google Clout Platform console: https://console.cloud.google.com/?hl=es
 Una vez creado dentro del proyecto se debe acceder a Apis y Servicios y Credenciales
+
+
 ![imagen](https://github.com/3ralon/decide-single-zambrano/assets/73229438/6c03e350-7a5e-4161-b5b3-f7385190cce6)
 
 Ahí se elige el proyecto creado y se añade la dirección host/authentication/google/login/callback/ en el caso del puerto 8000 sería:
+
+
 ![imagen](https://github.com/3ralon/decide-single-zambrano/assets/73229438/e6391906-8acf-4222-ab44-a7d502848382)
 
 Una vez configurado eso se selecciona a la derecha Secreto del cliente y Descargar JSON.
